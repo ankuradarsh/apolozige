@@ -12,7 +12,7 @@ const THOUGHTS = [
 ];
 
 const FINAL =
-  "Pukuuuu, I don't want a perfect relationship. I want a relationship where we keep learning, communicating, forgiving, and loving each other a little better every day. ❤️";
+  "Pukuuuu, I know we're not officially anything yet, only because I haven't asked you yet. But we've already started something, and we've already told each other how we feel. So whatever we are right now, I don't want a perfect relationship. I want a relationship where we keep learning, communicating, forgiving, and loving each other a little better every day. ❤️";
 
 export default function LoveStory() {
   const words = FINAL.split(' ');
@@ -70,7 +70,7 @@ export default function LoveStory() {
               initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: 0.3 + i * 0.07, duration: 0.5 }}
+              transition={{ delay: 0.3 + i * 0.05, duration: 0.5 }}
             >
               {w}&nbsp;
             </motion.span>

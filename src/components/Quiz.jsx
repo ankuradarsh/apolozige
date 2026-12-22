@@ -8,7 +8,7 @@ import { Teddy } from './illustrations.jsx';
 // Every answer is lovingly "right". `best` marks the one I was secretly hoping for. 😌
 const QUESTIONS = [
   {
-    q: 'Who is the biggest pookie in this relationship?',
+    q: 'Who is the biggest pookie between the two of us?',
     options: [
       { a: 'Youuuu!', f: "Awww, you're the pookie, for sure! But shhh... we both are. 🥰" },
       { a: 'Obviously me!', f: 'Haha, confidence! I love it. You ARE a pookie. 😝' },

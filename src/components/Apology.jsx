@@ -37,7 +37,7 @@ const CARDS = [
     tint: 'from-blush-200/70',
     wide: true,
     text: [
-      "Pukuuuu, I never want to take your presence for granted. You are one of the best things that has ever happened to me, and I don't want to forget it even on busy, tired, or grumpy days. Thank you for being you, and for being mine. I love you, my favourite human. 🧸💗",
+      "Pukuuuu, I never want to take your presence for granted. You are one of the best things that has ever happened to me, and I don't want to forget it even on busy, tired, or grumpy days. Thank you for being you, and for being in my life. I love you, my favourite human. 🧸💗",
     ],
   },
 ];
@@ -53,7 +53,7 @@ export default function Apology() {
         {CARDS.map((c, i) => (
           <motion.article
             key={c.title}
-            className={`glass relative overflow-hidden rounded-[2rem] bg-gradient-to-br ${c.tint} to-white/40 p-6 sm:p-8 ${c.wide ? 'md:col-span-2' : ''}`}
+            className={`glass relative overflow-hidden rounded-[2rem] bg-gradient-to-br ${c.tint} to-white/40 p-6 sm:p-8`}
             initial={{ opacity: 0, y: 40, rotate: i % 2 ? 1.5 : -1.5 }}
             whileInView={{ opacity: 1, y: 0, rotate: 0 }}
             whileHover={{ y: -6 }}
