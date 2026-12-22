@@ -1,0 +1,211 @@
+@import '@fontsource-variable/quicksand';
+@import '@fontsource-variable/caveat';
+@import '@fontsource-variable/playfair-display';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: 'Quicksand Variable', system-ui, sans-serif;
+  color: #6b3f4f;
+  background: linear-gradient(160deg, #fff0f6 0%, #f6ecff 45%, #fff9f0 100%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+/* Cute heart cursor on devices with a fine pointer (desktop) */
+@media (pointer: fine) {
+  html,
+  body {
+    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><path d='M16 28s-11-7-11-15a6 6 0 0 1 11-3.3A6 6 0 0 1 27 13c0 8-11 15-11 15z' fill='%23ff6fa0' stroke='white' stroke-width='2'/></svg>") 16 16, auto;
+  }
+  a,
+  button,
+  [role='button'],
+  summary,
+  input {
+    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 32 32'><path d='M16 28s-11-7-11-15a6 6 0 0 1 11-3.3A6 6 0 0 1 27 13c0 8-11 15-11 15z' fill='%23f04b86' stroke='white' stroke-width='1.6'/><circle cx='12' cy='11' r='2' fill='white' opacity='.7'/></svg>") 20 20, pointer;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid #b595f5;
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+
+::selection {
+  background: #ffbcd3;
+  color: #6b3f4f;
+}
+
+@layer components {
+  .glass {
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 12px 40px -12px rgba(240, 75, 134, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  }
+  .btn-cute {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-bold text-white shadow-soft transition-transform duration-200 select-none;
+    background: linear-gradient(135deg, #ff94b8, #f04b86);
+  }
+  .btn-cute:hover {
+    transform: translateY(-2px) scale(1.04);
+  }
+  .btn-cute:active {
+    transform: scale(0.96);
+  }
+  .btn-soft {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 font-bold text-blush-700 transition-all duration-200 select-none;
+    background: rgba(255, 255, 255, 0.8);
+    border: 2px solid #ffbcd3;
+  }
+  .btn-soft:hover {
+    background: #fff;
+    border-color: #ff94b8;
+    transform: translateY(-2px);
+  }
+  .text-gradient {
+    background: linear-gradient(90deg, #f04b86, #9a74e6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+/* ---------- Ambient animations ---------- */
+@keyframes float-up {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(0.8);
+    opacity: 0;
+  }
+  10% {
+    opacity: var(--o, 0.7);
+  }
+  90% {
+    opacity: var(--o, 0.7);
+  }
+  100% {
+    transform: translate3d(var(--dx, 30px), -115vh, 0) rotate(var(--rot, 40deg)) scale(1.1);
+    opacity: 0;
+  }
+}
+.float-up {
+  position: absolute;
+  bottom: -60px;
+  animation: float-up var(--dur, 16s) linear var(--delay, 0s) infinite;
+  will-change: transform;
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--r, 0deg));
+  }
+  50% {
+    transform: translateY(-10px) rotate(var(--r, 0deg));
+  }
+}
+.bob {
+  animation: bob var(--bob-dur, 4s) ease-in-out var(--bob-delay, 0s) infinite;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+.sway {
+  transform-origin: 50% 100%;
+  animation: sway 3.4s ease-in-out infinite;
+}
+
+@keyframes flutter {
+  0%,
+  100% {
+    transform: translateX(0) translateY(0) rotate(-8deg);
+  }
+  50% {
+    transform: translateX(26px) translateY(-14px) rotate(10deg);
+  }
+}
+.flutter {
+  animation: flutter 5s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+.twinkle {
+  animation: twinkle 2.6s ease-in-out infinite;
+}
+
+@keyframes beat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  15% {
+    transform: scale(1.18);
+  }
+  30% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.12);
+  }
+}
+.beat {
+  animation: beat 1.6s ease-in-out infinite;
+}
+
+@keyframes gradient-pan {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .float-up {
+    display: none;
+  }
+}
