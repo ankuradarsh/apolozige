@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Flower2, HeartHandshake, Sparkles, Smile, Ear, Footprints, Sun, LifeBuoy, Gem } from 'lucide-react';
+import { HeartHandshake, Smile, Sun, Gem } from 'lucide-react';
 import Section, { SectionTitle } from './Section.jsx';
 import { BearIllustration } from './illustrations.jsx';
 
@@ -23,57 +23,12 @@ const CARDS = [
     ],
   },
   {
-    icon: Sparkles,
-    title: 'You are never unimportant',
-    tint: 'from-[#ffe9c9]/80',
-    text: [
-      "I never ever want you to feel unloved, ignored, or like you're not a priority. If I ever made you feel that way, even for a second, I'm sorry. You are important. You are so, so important to me.",
-      "Meri jaan, if you ever feel like that again, please tell me. I'd much rather hear it from you than have you carry it alone.",
-    ],
-  },
-  {
-    icon: Flower2,
-    title: 'Beyond what words can explain',
-    tint: 'from-blush-200/70',
-    text: [
-      "I'm not great at putting big feelings into perfect words (you know your crazy boy 🙈), but I'll try: I love you beyond what words can explain. It's in the little things, thinking of you randomly, wanting to tell you about my day, feeling calm just knowing you exist.",
-      "You, Pukuuuu, are my favourite human. That has never changed, not even on the days I've failed to show it properly.",
-    ],
-  },
-  {
-    icon: Ear,
-    title: 'I want to listen, not defend myself',
-    tint: 'from-lilac-200/70',
-    text: [
-      "Next time something hurts you, I don't want my first reaction to be \"but I meant...\" or \"it wasn't like that\". I want to pause, listen, and actually try to understand how it felt for you.",
-      "Your feelings are valid, even when I don't get them straight away. Especially then. Understanding you matters way more to me than winning any argument.",
-    ],
-  },
-  {
-    icon: Footprints,
-    title: 'Actions, not just promises',
-    tint: 'from-[#ffe9c9]/80',
-    text: [
-      "I know promises are easy to say. That's why I don't want to just promise I'll be better, I want to show you. Through how I talk to you, how I react, how I show up, and how I treat you on ordinary days, not just after a mistake.",
-      "Hold me to it, pookieee. Gently if you can, because I'm still learning, but honestly, if you need to.",
-    ],
-  },
-  {
     icon: Sun,
     title: 'Smile, laugh, live',
     tint: 'from-blush-200/70',
     text: [
       "More than anything, I want to see you smiling, laughing till your stomach hurts, and enjoying your life in all the little ways. Eating the foods you love, chasing what makes you happy, being fully yourself.",
       "And if I get to be a small part of those moments, that's honestly the best thing in my world.",
-    ],
-  },
-  {
-    icon: LifeBuoy,
-    title: 'Even on the difficult days',
-    tint: 'from-lilac-200/70',
-    text: [
-      "We're going to have tough days, because everyone does. I don't want us to go silent or build walls on those days. I want us to talk, to be patient with each other, to say \"hey, I'm struggling\" without fear.",
-      "Communicating, understanding and supporting each other: that's the kind of us I want. Even on the hard days. Especially on the hard days.",
     ],
   },
   {
